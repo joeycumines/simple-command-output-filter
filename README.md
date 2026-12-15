@@ -5,6 +5,7 @@ Executes a `command [args...]`, filters its `stdout` based on user-defined patte
 
 ## Table of Contents
 
+- [Installation](#installation)
 - [Synopsis](#synopsis)
 - [Options](#options)
 - [Pattern Matching](#pattern-matching)
@@ -14,6 +15,21 @@ Executes a `command [args...]`, filters its `stdout` based on user-defined patte
 - [Execution & Transparency](#execution--transparency)
     - [Exit Status](#exit-status)
 - [Examples](#examples)
+
+## Installation
+
+Each [GitHub release](https://github.com/joeycumines/simple-command-output-filter/releases) carries an archive per
+platform, named `simple-command-output-filter-<tag>-<goos>-<goarch>`. Linux and macOS archives are `.tar.gz`, Windows
+archives are `.zip`, and each has a `.sha256` checksum file beside it. Builds cover Linux (`386`, `amd64`, `arm64`),
+macOS (`amd64`, `arm64`), and Windows (`386`, `amd64`, `arm64`).
+
+A container image is published for `linux/386`, `linux/amd64`, and `linux/arm64`:
+
+```sh
+docker run --rm ghcr.io/joeycumines/simple-command-output-filter:<version> --help
+```
+
+From source: `go install github.com/joeycumines/simple-command-output-filter@latest`.
 
 ## Synopsis
 
